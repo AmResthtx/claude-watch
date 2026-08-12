@@ -86,16 +86,16 @@ When the user names a moment ("around 2:30", "the last 30 seconds", "from 0:45 t
 
 | Surface | Install |
 |---------|---------|
-| **Claude Code** | `/plugin marketplace add taoufik123-collab/claude-watch` then `/plugin install watch@claude-watch` |
-| **claude.ai** (web) | [Download `watch.skill`](https://github.com/taoufik123-collab/claude-watch/releases/latest) → Settings → Capabilities → Skills → `+` |
-| **Codex** | `git clone https://github.com/taoufik123-collab/claude-watch.git ~/.codex/skills/watch` |
-| **Manual / dev** | `git clone https://github.com/taoufik123-collab/claude-watch.git ~/.claude/skills/watch` |
+| **Claude Code** | `/plugin marketplace add AmResthtx/claude-watch` then `/plugin install watch@claude-watch` |
+| **claude.ai** (web) | [Download `watch.skill`](https://github.com/AmResthtx/claude-watch/releases/latest) → Settings → Capabilities → Skills → `+` |
+| **Codex** | `git clone https://github.com/AmResthtx/claude-watch.git ~/.codex/skills/watch` |
+| **Manual / dev** | `git clone https://github.com/AmResthtx/claude-watch.git ~/.claude/skills/watch` |
 | **Configuration** | Optional: `export WATCH_VAULT_DIR=/path/to/your/obsidian/vault` to enable auto-save. Auto-detects `~/Second brain/`, `~/Documents/Obsidian/`, `~/Obsidian/`. |
 
 ### Claude Code
 
 ```
-/plugin marketplace add taoufik123-collab/claude-watch
+/plugin marketplace add AmResthtx/claude-watch
 /plugin install watch@claude-watch
 ```
 
@@ -103,7 +103,7 @@ Update later with `/plugin update watch@claude-watch`.
 
 ### claude.ai (web)
 
-1. [Download `watch.skill`](https://github.com/taoufik123-collab/claude-watch/releases/latest) from the latest release.
+1. [Download `watch.skill`](https://github.com/AmResthtx/claude-watch/releases/latest) from the latest release.
 2. Go to Settings → Capabilities → Skills.
 3. Click `+` and drop the file in.
 
@@ -112,13 +112,13 @@ Enable "Code execution and file creation" under Capabilities first — the skill
 ### Codex
 
 ```bash
-git clone https://github.com/taoufik123-collab/claude-watch.git ~/.codex/skills/watch
+git clone https://github.com/AmResthtx/claude-watch.git ~/.codex/skills/watch
 ```
 
 ### Manual (developer)
 
 ```bash
-git clone https://github.com/taoufik123-collab/claude-watch.git ~/.claude/skills/watch
+git clone https://github.com/AmResthtx/claude-watch.git ~/.claude/skills/watch
 ```
 
 ## First run
@@ -221,4 +221,4 @@ Built on `yt-dlp`, `ffmpeg`, and Claude's multimodal `Read` tool. Whisper transc
 
 ---
 
-[github.com/taoufik123-collab/claude-watch](https://github.com/taoufik123-collab/claude-watch) · [Credits](#credits) · [LICENSE](LICENSE)
+[github.com/AmResthtx/claude-watch](https://github.com/AmResthtx/claude-watch) · [Credits](#credits) · [LICENSE](LICENSE)
